@@ -19,8 +19,7 @@ FONT_PATH = next(
     os.path.join(_HERE, "digital-7.ttf"),
 )
 
-# Countdown target: 8:00 AM Pacific (PST), December 31, 2026
-END = datetime(2026, 12, 31, 8, 0, 0, tzinfo=ZoneInfo("America/Los_Angeles"))
+END = datetime(2026, 12, 30, 8, 0, 0, tzinfo=ZoneInfo("America/Los_Angeles"))
 
 W, H = 600, 170
 LABELS = ("DAYS", "HOURS", "MINUTES", "SECONDS")
